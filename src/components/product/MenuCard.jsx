@@ -36,7 +36,7 @@ export function MenuCard() {
       <div className="flex flex-wrap items-center justify-between gap-4 mb-6">
         <h1 className="text-3xl font-semibold uppercase">Our Menu</h1>
 
-        <div className="flex flex-wrap items-center gap-4 bg-stone-50 p-3 rounded-2xl">
+        <div className="flex flex-wrap items-center gap-4  p-3 rounded-2xl">
           <div className="font-bold mr-2 flex flex-col">
             <span>Sort Products</span>
             <span className="text-xs font-light">Get Better Selection</span>
